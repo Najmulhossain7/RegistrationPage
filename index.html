@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Registration</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h2>📝 Registration Page</h2>
+    <form id="registerForm">
+      <label>Full Name</label>
+      <input type="text" id="fullname" required>
+
+      <label>Email</label>
+      <input type="email" id="email" required>
+
+      <label>Password</label>
+      <input type="password" id="password" required>
+
+      <label>Confirm Password</label>
+      <input type="password" id="confirmPassword" required>
+
+      <button type="submit">Register</button>
+      <p id="message"></p>
+    </form>
+
+    <div id="userList">
+      <h3>Registered Users</h3>
+      <ul id="users"></ul>
+    </div>
+  </div>
+</body>
+</html>
